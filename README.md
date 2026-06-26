@@ -1,2 +1,2 @@
 # Reading
-NOw CheCK ThIs! [Wiki](https://github.com/Cgrun/Reading/wiki).
+NOw TaKE ThIs! [Wiki](https://github.com/Cgrun/Reading/wiki).
